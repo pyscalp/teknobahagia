@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="aiGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#F59E0B;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#D97706;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="#F8FAFC"/>
+  <g transform="translate(75,50)">
+    <rect x="50" y="50" width="150" height="100" rx="15" fill="url(#aiGrad)"/>
+    <circle cx="125" cy="80" r="15" fill="#FFF"/>
+    <path d="M125 65 L135 75 L125 85 L115 75 Z" fill="#F59E0B"/>
+    <rect x="70" y="110" width="110" height="25" fill="#FFF" rx="5"/>
+    <rect x="80" y="115" width="20" height="15" fill="#3B82F6" rx="2"/>
+    <rect x="110" y="115" width="30" height="15" fill="#10B981" rx="2"/>
+    <rect x="150" y="115" width="25" height="15" fill="#F59E0B" rx="2"/>
+    <circle cx="90" cy="100" r="3" fill="#FFF"/>
+    <circle cx="125" cy="100" r="3" fill="#FFF"/>
+    <circle cx="160" cy="100" r="3" fill="#FFF"/>
+  </g>
+  <text x="200" y="250" text-anchor="middle" fill="#D97706" font-family="Arial" font-size="18" font-weight="bold">AI Analytics Platform</text>
+</svg>

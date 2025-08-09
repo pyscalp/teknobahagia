@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Produk - Teknologi Kawasan Bahagia</title>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/src/style.css">
+</head>
+<body class="bg-gray-50">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-lg fixed w-full top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex items-center">
+                    <img src="/favicon.svg" alt="Logo" class="h-8 w-8 mr-3">
+                    <span class="text-xl font-bold text-gray-900">Teknologi Kawasan Bahagia</span>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-4">
+                        <a href="/" class="nav-link">Beranda</a>
+                        <a href="/about.html" class="nav-link">Tentang</a>
+                        <a href="/services.html" class="nav-link">Layanan</a>
+                        <a href="/products.html" class="nav-link active">Produk</a>
+                        <a href="/contact.html" class="nav-link">Kontak</a>
+                    </div>
+                </div>
+                <div class="md:hidden">
+                    <button id="mobile-menu-btn" class="text-gray-500 hover:text-gray-600">
+                        <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div id="mobile-menu" class="md:hidden hidden">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3 bg-white border-t">
+                <a href="/" class="nav-link block px-3 py-2">Beranda</a>
+                <a href="/about.html" class="nav-link block px-3 py-2">Tentang</a>
+                <a href="/services.html" class="nav-link block px-3 py-2">Layanan</a>
+                <a href="/products.html" class="nav-link block px-3 py-2 active">Produk</a>
+                <a href="/contact.html" class="nav-link block px-3 py-2">Kontak</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="pt-16 bg-gradient-to-br from-blue-600 to-blue-800 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
+            <div class="text-center">
+                <h1 class="text-4xl md:text-6xl font-bold mb-6">Produk Inovatif</h1>
+                <p class="text-xl text-blue-100 max-w-3xl mx-auto">
+                    Jelajahi rangkaian produk teknologi terdepan yang dirancang untuk menciptakan kawasan yang lebih cerdas dan bahagia
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Products -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
+                    Produk Unggulan
+                </h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    Solusi teknologi yang telah terbukti meningkatkan efisiensi dan kualitas hidup di berbagai kawasan
+                </p>
+            </div>
+            
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 mb-16">
+                <!-- Smart Home System -->
+                <div class="card group hover:scale-105 transition-all duration-300">
+                    <div class="mb-6">
+                        <img src="/images/product-smart-home.svg" alt="Smart Home System" class="w-full h-48 object-cover rounded-lg">
+                    </div>
+                    <div class="flex items-center justify-between mb-4">
+                        <span class="bg-blue-100 text-blue-800 text-xs font-semibold px-2.5 py-0.5 rounded">Smart Home</span>
+                        <span class="text-2xl font-bold text-primary">Rp 25.000.000</span>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-gray-900">Smart Home System</h3>
+                    <p class="text-gray-600 mb-4">
+                        Sistem rumah pintar terintegrasi yang memungkinkan kontrol otomatis pencahayaan, 
+                        keamanan, dan perangkat elektronik melalui aplikasi mobile.
+                    </p>
+                    <div class="mb-4">
+                        <h4 class="font-semibold text-gray-900 mb-2">Fitur Utama:</h4>
+                        <ul class="text-sm text-gray-600 space-y-1">
+                            <li>• Kontrol pencahayaan otomatis</li>
+                            <li>• Sistem keamanan terintegrasi</li>
+                            <li>• Monitoring energi real-time</li>
+                            <li>• Voice control support</li>
+                        </ul>
+                    </div>
+                    <button class="btn-primary w-full">Pelajari Lebih Lanjut</button>
+                </div>
+
+                <!-- IoT Sensor Network -->
+                <div class="card group hover:scale-105 transition-all duration-300">
+                    <div class="mb-6">
+                        <img src="/images/product-iot-sensor.svg" alt="IoT Sensor Network" class="w-full h-48 object-cover rounded-lg">
+                    </div>
+                    <div class="flex items-center justify-between mb-4">
+                        <span class="bg-green-100 text-green-800 text-xs font-semibold px-2.5 py-0.5 rounded">IoT Solution</span>
+                        <span class="text-2xl font-bold text-secondary">Rp 15.000.000</span>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-gray-900">IoT Sensor Network</h3>
+                    <p class="text-gray-600 mb-4">
+                        Jaringan sensor IoT untuk monitoring lingkungan, kualitas udara, suhu, kelembaban, 
+                        dan parameter penting lainnya secara real-time.
+                    </p>
+                    <div class="mb-4">
+                        <h4 class="font-semibold text-gray-900 mb-2">Fitur Utama:</h4>
+                        <ul class="text-sm text-gray-600 space-y-1">
+                            <li>• Multi-sensor monitoring</li>
+                            <li>• Wireless connectivity</li>
+                            <li>• Data analytics dashboard</li>
+                            <li>• Alert system</li>
+                        </ul>
+                    </div>
+                    <button class="btn-secondary w-full">Pelajari Lebih Lanjut</button>
+                </div>
+
+                <!-- AI Analytics Platform -->
+                <div class="card group hover:scale-105 transition-all duration-300">
+                    <div class="mb-6">
+                        <img src="/images/product-ai-analytics.svg" alt="AI Analytics Platform" class="w-full h-48 object-cover rounded-lg">
+                    </div>
+                    <div class="flex items-center justify-between mb-4">
+                        <span class="bg-yellow-100 text-yellow-800 text-xs font-semibold px-2.5 py-0.5 rounded">AI Platform</span>
+                        <span class="text-2xl font-bold text-accent">Rp 50.000.000</span>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-gray-900">AI Analytics Platform</h3>
+                    <p class="text-gray-600 mb-4">
+                        Platform analitik berbasis AI untuk mengolah big data dan memberikan insights 
+                        prediktif yang membantu pengambilan keputusan strategis.
+                    </p>
+                    <div class="mb-4">
+                        <h4 class="font-semibold text-gray-900 mb-2">Fitur Utama:</h4>
+                        <ul class="text-sm text-gray-600 space-y-1">
+                            <li>• Machine learning algorithms</li>
+                            <li>• Predictive analytics</li>
+                            <li>• Interactive dashboards</li>
+                            <li>• API integration</li>
+                        </ul>
+                    </div>
+                    <button class="bg-accent text-white px-6 py-3 rounded-lg font-semibold hover:bg-yellow-600 transition-colors duration-300 w-full">Pelajari Lebih Lanjut</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Categories -->
+    <section class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Kategori Produk</h2>
+                <p class="text-xl text-gray-600">Temukan solusi yang tepat untuk kebutuhan spesifik Anda</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="bg-white rounded-xl p-6 text-center hover:shadow-lg transition-shadow duration-300">
+                    <div class="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <svg class="w-8 h-8 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 15a4 4 0 004 4h9a5 5 0 10-.1-9.999 5.002 5.002 0 10-9.78 2.096A4.001 4.001 0 003 15z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-lg font-semibold mb-2">Cloud Solutions</h3>
+                    <p class="text-gray-600 text-sm">Infrastruktur cloud yang scalable dan secure</p>
+                </div>
+
+                <div class="bg-white rounded-xl p-6 text-center hover:shadow-lg transition-shadow duration-300">
+                    <div class="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <svg class="w-8 h-8 text-secondary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 3v2m6-2v2M9 19v2m6-2v2M5 9H3m2 6H3m18-6h-2m2 6h-2M7 19h10a2 2 0 002-2V7a2 2 0 00-2-2H7a2 2 0 00-2 2v10a2 2 0 002 2zM9 9h6v6H9V9z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-lg font-semibold mb-2">IoT Devices</h3>
+                    <p class="text-gray-600 text-sm">Perangkat IoT untuk monitoring dan kontrol</p>
+                </div>
+
+                <div class="bg-white rounded-xl p-6 text-center hover:shadow-lg transition-shadow duration-300">
+                    <div class="w-16 h-16 bg-yellow-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <svg class="w-8 h-8 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-lg font-semibold mb-2">AI Solutions</h3>
+                    <p class="text-gray-600 text-sm">Kecerdasan buatan untuk otomasi cerdas</p>
+                </div>
+
+                <div class="bg-white rounded-xl p-6 text-center hover:shadow-lg transition-shadow duration-300">
+                    <div class="w-16 h-16 bg-purple-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <svg class="w-8 h-8 text-purple-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-lg font-semibold mb-2">Security Systems</h3>
+                    <p class="text-gray-600 text-sm">Sistem keamanan terintegrasi dan monitoring</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Plans -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Paket Berlangganan</h2>
+                <p class="text-xl text-gray-600">Pilih paket yang sesuai dengan kebutuhan dan budget Anda</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Basic Plan -->
+                <div class="card text-center">
+                    <h3 class="text-2xl font-bold mb-4">Basic</h3>
+                    <div class="text-4xl font-bold text-primary mb-6">
+                        Rp 5.000.000
+                        <span class="text-lg font-normal text-gray-600">/bulan</span>
+                    </div>
+                    <ul class="text-left space-y-3 mb-8">
+                        <li class="flex items-center">
+                            <svg class="w-5 h-5 text-green-500 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                            </svg>
+                            Basic IoT monitoring
+                        </li>
+                        <li class="flex items-center">
+                            <svg class="w-5 h-5 text-green-500 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                            </svg>
+                            Dashboard analytics
+                        </li>
+                        <li class="flex items-center">
+                            <svg class="w-5 h-5 text-green-500 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                            </svg>
+                            Email support
+                        </li>
+                        <li class="flex items-center">
+                            <svg class="w-5 h-5 text-green-500 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                            </svg>
+                            Up to 10 devices
+                        </li>
+                    </ul>
+                    <button class="btn-primary w-full">Pilih Paket</button>
+                </div>
+
+                <!-- Professional Plan -->
+                <div class="card text-center border-2 border-primary relative">
+                    <div class="absolute -top-4 left-1/2 transform -translate-x-1/2">
+                        <span class="bg-primary text-white px-4 py-1 rounded-full text-sm font-semibold">Populer</span>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">Professional</h3>
+                    <div class="text-4xl font-bold text-primary mb-6">
+                        Rp 15.000.000
+                        <span class="text-lg font-normal text-gray-600">/bulan</span>
+                    </div>
+                    <ul class="text-left space-y-3 mb-8">
+                        <li class="flex items-center">
+                            <svg class="w-5 h-5 text-green-500 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                            </svg>
+                            Advanced IoT monitoring
+                        </li>
+                        <li class="flex items-center">
+                            <svg class="w-5 h-5 text-green-500 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                            </svg>
+                            AI-powered analytics
+                        </li>
+                        <li class="flex items-center">
+                            <svg class="w-5 h-5 text-green-500 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                            </svg>
+                            24/7 phone support
+                        </li>
+                        <li class="flex items-center">
+                            <svg class="w-5 h-5 text-green-500 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                            </svg>
+                            Up to 100 devices
+                        </li>
+                        <li class="flex items-center">
+                            <svg class="w-5 h-5 text-green-500 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                            </svg>
+                            Custom integrations
+                        </li>
+                    </ul>
+                    <button class="btn-primary w-full">Pilih Paket</button>
+                </div>
+
+                <!-- Enterprise Plan -->
+                <div class="card text-center">
+                    <h3 class="text-2xl font-bold mb-4">Enterprise</h3>
+                    <div class="text-4xl font-bold text-primary mb-6">
+                        Custom
+                        <span class="text-lg font-normal text-gray-600">/bulan</span>
+                    </div>
+                    <ul class="text-left space-y-3 mb-8">
+                        <li class="flex items-center">
+                            <svg class="w-5 h-5 text-green-500 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                            </svg>
+                            Full-scale IoT ecosystem
+                        </li>
+                        <li class="flex items-center">
+                            <svg class="w-5 h-5 text-green-500 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                            </svg>
+                            Advanced AI & ML
+                        </li>
+                        <li class="flex items-center">
+                            <svg class="w-5 h-5 text-green-500 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                            </svg>
+                            Dedicated support team
+                        </li>
+                        <li class="flex items-center">
+                            <svg class="w-5 h-5 text-green-500 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                            </svg>
+                            Unlimited devices
+                        </li>
+                        <li class="flex items-center">
+                            <svg class="w-5 h-5 text-green-500 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                            </svg>
+                            On-premise deployment
+                        </li>
+                    </ul>
+                    <button class="bg-gray-800 text-white px-6 py-3 rounded-lg font-semibold hover:bg-gray-700 transition-colors duration-300 w-full">Hubungi Kami</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-20 bg-gradient-to-r from-blue-600 to-green-600 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-3xl md:text-4xl font-bold mb-6">
+                Tertarik dengan Produk Kami?
+            </h2>
+            <p class="text-xl mb-8 max-w-2xl mx-auto">
+                Dapatkan demo gratis dan konsultasi untuk mengetahui produk mana yang paling sesuai dengan kebutuhan Anda.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="/contact.html" class="bg-white text-blue-600 px-8 py-4 rounded-lg font-semibold text-lg hover:bg-gray-100 transition-colors duration-300">
+                    Request Demo
+                </a>
+                <a href="/contact.html" class="bg-transparent border-2 border-white text-white px-8 py-4 rounded-lg font-semibold text-lg hover:bg-white hover:text-blue-600 transition-colors duration-300">
+                    Konsultasi Gratis
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <div class="flex items-center mb-4">
+                        <img src="/favicon.svg" alt="Logo" class="h-8 w-8 mr-3">
+                        <span class="text-xl font-bold">Teknologi Kawasan Bahagia</span>
+                    </div>
+                    <p class="text-gray-400">
+                        Menciptakan masa depan yang lebih baik melalui inovasi teknologi yang berkelanjutan.
+                    </p>
+                </div>
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Navigasi</h3>
+                    <ul class="space-y-2">
+                        <li><a href="/" class="text-gray-400 hover:text-white transition-colors">Beranda</a></li>
+                        <li><a href="/about.html" class="text-gray-400 hover:text-white transition-colors">Tentang</a></li>
+                        <li><a href="/services.html" class="text-gray-400 hover:text-white transition-colors">Layanan</a></li>
+                        <li><a href="/products.html" class="text-gray-400 hover:text-white transition-colors">Produk</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Layanan</h3>
+                    <ul class="space-y-2">
+                        <li><a href="/services.html" class="text-gray-400 hover:text-white transition-colors">Smart City Solutions</a></li>
+                        <li><a href="/services.html" class="text-gray-400 hover:text-white transition-colors">IoT Development</a></li>
+                        <li><a href="/services.html" class="text-gray-400 hover:text-white transition-colors">AI Analytics</a></li>
+                        <li><a href="/services.html" class="text-gray-400 hover:text-white transition-colors">Cloud Services</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Kontak</h3>
+                    <ul class="space-y-2 text-gray-400">
+                        <li>Email: info@teknobahagia.com</li>
+                        <li>Telepon: +62 21 1234 5678</li>
+                        <li>Alamat: Jakarta, Indonesia</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
+                <p>&copy; 2025 Teknologi Kawasan Bahagia. Semua hak dilindungi.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+    </script>
+</body>
+</html>

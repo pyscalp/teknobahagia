@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tentang Kami - Teknologi Kawasan Bahagia</title>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/src/style.css">
+</head>
+<body class="bg-gray-50">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-lg fixed w-full top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex items-center">
+                    <img src="/favicon.svg" alt="Logo" class="h-8 w-8 mr-3">
+                    <span class="text-xl font-bold text-gray-900">Teknologi Kawasan Bahagia</span>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-4">
+                        <a href="/" class="nav-link">Beranda</a>
+                        <a href="/about.html" class="nav-link active">Tentang</a>
+                        <a href="/services.html" class="nav-link">Layanan</a>
+                        <a href="/products.html" class="nav-link">Produk</a>
+                        <a href="/contact.html" class="nav-link">Kontak</a>
+                    </div>
+                </div>
+                <div class="md:hidden">
+                    <button id="mobile-menu-btn" class="text-gray-500 hover:text-gray-600">
+                        <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div id="mobile-menu" class="md:hidden hidden">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3 bg-white border-t">
+                <a href="/" class="nav-link block px-3 py-2">Beranda</a>
+                <a href="/about.html" class="nav-link block px-3 py-2 active">Tentang</a>
+                <a href="/services.html" class="nav-link block px-3 py-2">Layanan</a>
+                <a href="/products.html" class="nav-link block px-3 py-2">Produk</a>
+                <a href="/contact.html" class="nav-link block px-3 py-2">Kontak</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="pt-16 bg-gradient-to-br from-blue-600 to-blue-800 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
+            <div class="text-center">
+                <h1 class="text-4xl md:text-6xl font-bold mb-6">Tentang Kami</h1>
+                <p class="text-xl text-blue-100 max-w-3xl mx-auto">
+                    Mengenal lebih dekat visi, misi, dan tim di balik inovasi teknologi yang mengubah kawasan menjadi lebih bahagia
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Company Story -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-6">Cerita Kami</h2>
+                    <p class="text-lg text-gray-600 mb-6">
+                        Teknologi Kawasan Bahagia didirikan pada tahun 2020 dengan visi menciptakan ekosistem teknologi 
+                        yang dapat meningkatkan kualitas hidup masyarakat di berbagai kawasan. Kami percaya bahwa teknologi 
+                        harus dapat diakses dan memberikan manfaat nyata bagi semua orang.
+                    </p>
+                    <p class="text-lg text-gray-600 mb-6">
+                        Berawal dari tim kecil yang terdiri dari para ahli teknologi, kami telah berkembang menjadi 
+                        perusahaan yang dipercaya oleh ratusan klien di seluruh Indonesia. Komitmen kami adalah 
+                        menghadirkan solusi teknologi yang inovatif, berkelanjutan, dan mudah digunakan.
+                    </p>
+                    <div class="grid grid-cols-2 gap-6">
+                        <div class="text-center">
+                            <div class="text-3xl font-bold text-primary mb-2">500+</div>
+                            <div class="text-gray-600">Proyek Selesai</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-3xl font-bold text-secondary mb-2">50+</div>
+                            <div class="text-gray-600">Tim Ahli</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="flex justify-center">
+                    <img src="/images/about-team.svg" alt="Tim Kami" class="w-full max-w-lg">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Vision Mission -->
+    <section class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Visi & Misi</h2>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div class="card">
+                    <div class="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mb-6">
+                        <svg class="w-8 h-8 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4 text-gray-900">Visi</h3>
+                    <p class="text-gray-600 text-lg">
+                        Menjadi perusahaan teknologi terdepan di Indonesia yang menciptakan kawasan-kawasan bahagia 
+                        melalui implementasi teknologi cerdas dan berkelanjutan, sehingga meningkatkan kualitas hidup 
+                        masyarakat secara menyeluruh.
+                    </p>
+                </div>
+                <div class="card">
+                    <div class="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mb-6">
+                        <svg class="w-8 h-8 text-secondary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4 text-gray-900">Misi</h3>
+                    <ul class="text-gray-600 text-lg space-y-2">
+                        <li>• Mengembangkan solusi teknologi inovatif yang mudah diakses</li>
+                        <li>• Memberikan layanan berkualitas tinggi dengan dukungan terbaik</li>
+                        <li>• Membangun kemitraan strategis untuk pertumbuhan berkelanjutan</li>
+                        <li>• Menciptakan dampak positif bagi masyarakat dan lingkungan</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Values -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Nilai-Nilai Kami</h2>
+                <p class="text-xl text-gray-600">Prinsip yang memandu setiap langkah perjalanan kami</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="text-center">
+                    <div class="w-20 h-20 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <svg class="w-10 h-10 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-gray-900">Inovasi</h3>
+                    <p class="text-gray-600">Selalu mencari cara baru dan kreatif untuk memecahkan masalah dengan teknologi terdepan</p>
+                </div>
+                <div class="text-center">
+                    <div class="w-20 h-20 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <svg class="w-10 h-10 text-secondary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-gray-900">Kepedulian</h3>
+                    <p class="text-gray-600">Mengutamakan kepentingan klien dan masyarakat dalam setiap solusi yang kami berikan</p>
+                </div>
+                <div class="text-center">
+                    <div class="w-20 h-20 bg-yellow-100 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <svg class="w-10 h-10 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-gray-900">Kecepatan</h3>
+                    <p class="text-gray-600">Memberikan respons cepat dan implementasi yang efisien tanpa mengorbankan kualitas</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <div class="flex items-center mb-4">
+                        <img src="/favicon.svg" alt="Logo" class="h-8 w-8 mr-3">
+                        <span class="text-xl font-bold">Teknologi Kawasan Bahagia</span>
+                    </div>
+                    <p class="text-gray-400">
+                        Menciptakan masa depan yang lebih baik melalui inovasi teknologi yang berkelanjutan.
+                    </p>
+                </div>
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Navigasi</h3>
+                    <ul class="space-y-2">
+                        <li><a href="/" class="text-gray-400 hover:text-white transition-colors">Beranda</a></li>
+                        <li><a href="/about.html" class="text-gray-400 hover:text-white transition-colors">Tentang</a></li>
+                        <li><a href="/services.html" class="text-gray-400 hover:text-white transition-colors">Layanan</a></li>
+                        <li><a href="/products.html" class="text-gray-400 hover:text-white transition-colors">Produk</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Layanan</h3>
+                    <ul class="space-y-2">
+                        <li><a href="/services.html" class="text-gray-400 hover:text-white transition-colors">Smart City Solutions</a></li>
+                        <li><a href="/services.html" class="text-gray-400 hover:text-white transition-colors">IoT Development</a></li>
+                        <li><a href="/services.html" class="text-gray-400 hover:text-white transition-colors">AI Analytics</a></li>
+                        <li><a href="/services.html" class="text-gray-400 hover:text-white transition-colors">Cloud Services</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Kontak</h3>
+                    <ul class="space-y-2 text-gray-400">
+                        <li>Email: info@teknobahagia.com</li>
+                        <li>Telepon: +62 21 1234 5678</li>
+                        <li>Alamat: Jakarta, Indonesia</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
+                <p>&copy; 2025 Teknologi Kawasan Bahagia. Semua hak dilindungi.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+    </script>
+</body>
+</html>
